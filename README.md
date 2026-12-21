@@ -4,7 +4,7 @@
 
 <p align="center"><b>Ren</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-<p align="center"><a href="https://github.com/mengkubbbb">GitHub</a> · <a href="https://Dungeonstudio.dev">Website</a></p>
+<p align="center"><a href="https://github.com/mengkubbbb">GitHub</a> · <a href="https://dungeonstudio.dev">Website</a></p>
 
 <details open>
 <summary><b>📌 Top projects</b></summary>
